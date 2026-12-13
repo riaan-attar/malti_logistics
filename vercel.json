@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "buildCommand": "node mirror/build.mjs",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "Content-Security-Policy", "value": "default-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'" }]
+    }
+  ]
+}

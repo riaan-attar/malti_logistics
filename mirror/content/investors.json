@@ -1,0 +1,38 @@
+{
+  "Investor": {
+    "INVESTORS": "INVESTORS",
+    "INVESTOR RELATIONS": "INVESTOR RELATIONS",
+    "Lumimous": "Lumimous",
+    "Luminous is a key advisor on sustainable logistics practices. They guide Himon in optimizing our global fleet for reduced emissions and implementing green certifications in our warehousing and port operations.": "Luminous is a key advisor on sustainable logistics practices. They guide Himon in optimizing our global fleet for reduced emissions and implementing green certifications in our warehousing and port operations.",
+    "Website": "Website",
+    "Acme Corp": "Acme Corp",
+    "Acme Corp is a strategic market access partner. They leverage their extensive network to accelerate Himon's penetration into major manufacturing hubs across Asia and Western Europe.": "Acme Corp is a strategic market access partner. They leverage their extensive network to accelerate Himon's penetration into major manufacturing hubs across Asia and Western Europe.",
+    "Nietzsche": "Nietzsche",
+    "Nietzsche specializes in global trade compliance systems. They ensure our automated documentation and customs procedures remain ahead of evolving international trade laws and regulations.": "Nietzsche specializes in global trade compliance systems. They ensure our automated documentation and customs procedures remain ahead of evolving international trade laws and regulations.",
+    "Epicurious": "Epicurious",
+    "Epicurious focuses on enhancing our last-mile customer experience. They consult on optimizing delivery communication and developing digital Proof-of-Delivery features for maximum user satisfaction.": "Epicurious focuses on enhancing our last-mile customer experience. They consult on optimizing delivery communication and developing digital Proof-of-Delivery features for maximum user satisfaction.",
+    "Polymath": "Polymath",
+    "Polymath is our primary partner for sustainable energy solutions. They provide the electric fleet infrastructure and carbon tracking modules utilized for reducing our environmental footprint across the globe": "Polymath is our primary partner for sustainable energy solutions. They provide the electric fleet infrastructure and carbon tracking modules utilized for reducing our environmental footprint across the globe",
+    "Nexus": "Nexus",
+    "Nexus is our primary partner for global freight infrastructure. They provide the expansive physical network and terminal access required for seamless international transit and multimodal cargo movements": "Nexus is our primary partner for global freight infrastructure. They provide the expansive physical network and terminal access required for seamless international transit and multimodal cargo movements",
+    "Quantis": "Quantis",
+    "Quantis is our primary partner for machine learning development. They design and maintain the predictive algorithms used for route optimization, demand forecasting, and automated supply chain decision-making": "Quantis is our primary partner for machine learning development. They design and maintain the predictive algorithms used for route optimization, demand forecasting, and automated supply chain decision-making",
+    "Altis": "Altis",
+    "Altis is our primary partner for high-value asset protection. They supply the advanced encryption protocols and physical security systems used for securing sensitive shipments and high-tech warehouse facilities.": "Altis is our primary partner for high-value asset protection. They supply the advanced encryption protocols and physical security systems used for securing sensitive shipments and high-tech warehouse facilities."
+  },
+  "Partner": {
+    "PARTNER": "PARTNER",
+    "STRATEGIC ALLIANCES": "STRATEGIC ALLIANCES",
+    "Galileo": "Galileo",
+    "Galileo is our anchor investor. They provide the foundational capital and strategic governance to scale our AI platform across new international trade routes and emerging markets.": "Galileo is our anchor investor. They provide the foundational capital and strategic governance to scale our AI platform across new international trade routes and emerging markets.",
+    "Spherule": "Spherule",
+    "Spherule is our core technology partner. They collaborate on developing the next generation of our predictive analytics engine, driving efficiency in global freight forecasting & resource allocation.": "Spherule is our core technology partner. They collaborate on developing the next generation of our predictive analytics engine, driving efficiency in global freight forecasting & resource allocation.",
+    "Zenith": "Zenith",
+    "Zenith is our primary partner for satellite connectivity solutions. They supply the low-latency communication hardware used for maintaining constant visibility in remote regions and deep-sea maritime shipping lanes": "Zenith is our primary partner for satellite connectivity solutions. They supply the low-latency communication hardware used for maintaining constant visibility in remote regions and deep-sea maritime shipping lanes",
+    "Blueprint": "Blueprint",
+    "Blueprint is our primary partner for industrial design and automation. They engineer the robotic sorting systems and automated conveyor technology utilized for maximizing throughput in our fulfillment centers": "Blueprint is our primary partner for industrial design and automation. They engineer the robotic sorting systems and automated conveyor technology utilized for maximizing throughput in our fulfillment centers"
+  },
+  "Not visible on load (answers, menus)": {
+    "Avax is not a traditional consulting firm. We are a financial systems partner for modern enterprises — blending deep financial expertise with a systems-thinking approach to help companies navigate complexity, unlock clarity, and accelerate sustainable growth.": "Avax is not a traditional consulting firm. We are a financial systems partner for modern enterprises — blending deep financial expertise with a systems-thinking approach to help companies navigate complexity, unlock clarity, and accelerate sustainable growth."
+  }
+}
