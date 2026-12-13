@@ -1,0 +1,8 @@
+/* The saved page hides content until Framer's scripts animate it in. Those scripts
+   are not here, so show it straight away. Hover-only dots and icons stay hidden. */
+#main :is([style*="opacity: 0;"], [style*="opacity: 0.001;"]):not([data-framer-name="DOT"], [data-framer-name="Icon Left - Hover"]) {
+  opacity: 1 !important;
+}
+#main :is([style*="opacity: 0;"], [style*="opacity: 0.001;"]):is([style*="translateY("], [style*="translateX("]):not([data-framer-name="DOT"], [data-framer-name="Icon Left - Hover"], [style*="%"]) {
+  transform: none !important;
+}
