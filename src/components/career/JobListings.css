@@ -1,0 +1,48 @@
+.job-listings__list {
+  margin-top: 24px;
+}
+
+.job-listings__list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 0;
+  border-top: 1px solid var(--border);
+}
+
+.job-listings__list li:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.job-listings__info h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.job-listings__badges {
+  display: flex;
+  gap: 10px;
+}
+
+.job-listings__badge {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+
+.job-listings__apply {
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .job-listings__list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

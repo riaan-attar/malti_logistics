@@ -1,0 +1,22 @@
+/* Desktop loading screen: the original removed it with JavaScript. */
+.framer-1gdz00r-container {
+  animation: preloader-out 0.5s ease 1s forwards;
+}
+@keyframes preloader-out {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* Desktop header while over the hero (Framer's "Desktop - Transparent" variant). */
+header[data-top] { background-color: transparent !important; }
+header[data-top] .framer-1by8g1 { --border-color: rgba(255, 255, 255, 0.15) !important; }
+header[data-top] .framer-18ez4dj img { filter: brightness(0) invert(1); }
+header[data-top] nav p { color: #fff !important; }
+header[data-top] nav .framer-7g4gp7 { background-color: #fff !important; }
+header[data-top] .framer-g3klem-container a { background-color: #fff !important; }
+header[data-top] .framer-g3klem-container p { color: #1c1c1c !important; }
+header[data-top] .framer-g3klem-container [data-framer-name='DOT'] { background-color: #1c1c1c !important; }
+
+a:hover [data-framer-name='DOT'],
+.hover > [data-framer-name] [data-framer-name='DOT'] { opacity: 1 !important; }
+
+.framer-gUEQT[role='button'] { cursor: pointer; }
