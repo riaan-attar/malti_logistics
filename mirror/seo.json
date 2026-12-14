@@ -25,9 +25,7 @@
     "logistics Maharashtra"
   ],
   "noindex": [
-    "/legal/",
-    "/career/",
-    "/blog/"
+    "/legal/"
   ],
   "pages": {
     "/": [
@@ -65,18 +63,6 @@
     "/contact": [
       "Contact Malti Logistics, Nashik | Get a Quote",
       "Contact Malti Logistics in Nashik, Maharashtra for transport, warehousing and delivery enquiries."
-    ],
-    "/investors": [
-      "Investors | Malti Logistics, Nashik",
-      "Investor information from Malti Logistics, a transport and logistics company in Nashik."
-    ],
-    "/career": [
-      "Careers at Malti Logistics, Nashik",
-      "Careers in transport and logistics with Malti Logistics, Nashik."
-    ],
-    "/blog": [
-      "Logistics Blog | Malti Logistics, Nashik",
-      "Articles on freight, transport and supply chains from Malti Logistics, Nashik."
     ]
   }
 }

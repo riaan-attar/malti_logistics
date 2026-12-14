@@ -31,16 +31,15 @@
     return new Response(new Blob(parts));
   };
 
-  // Individual blog posts were removed: their cards on /blog are not clickable.
-  const post = (e) => {
-    const link = e.target.closest?.('a[href]');
-    if (!link || !new window.URL(link.href).pathname.startsWith('/blog/')) return;
-    e.preventDefault();
-    e.stopImmediatePropagation();
-  };
-  window.addEventListener('click', post, true);
-  window.addEventListener('auxclick', post, true);
-  const style = document.createElement('style');
-  style.textContent = 'a[href*="blog/"] { cursor: default !important; }';
-  document.documentElement.appendChild(style);
+  // Menu items sit in the middle of the header bar, not beside the logo.
+  const nav = document.createElement('style');
+  nav.textContent = `
+    @media (min-width: 810px) { header nav.framer-vodx53 p { font-size: 18px !important; } }
+    @media (min-width: 810px) { header nav.framer-vodx53 { justify-content: center !important; } }
+    @media (min-width: 1200px) {
+      header .framer-1rbkkgx { justify-content: space-between !important; }
+      header nav.framer-vodx53 { position: absolute !important; left: 50%; top: 50%; transform: translate(-50%, -50%) !important; width: max-content !important; flex: none !important; }
+      header .framer-g3klem-container { margin-left: auto; }
+    }`;
+  document.documentElement.appendChild(nav);
 })();

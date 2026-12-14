@@ -1,1 +1,5 @@
-/blog/* /blog 301
+/career / 301
+/career/* / 301
+/blog / 301
+/blog/* / 301
+/investors / 301

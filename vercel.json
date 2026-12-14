@@ -43,8 +43,28 @@
   ],
   "redirects": [
     {
+      "source": "/career",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/career/:slug",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug",
-      "destination": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/investors",
+      "destination": "/",
       "permanent": true
     }
   ]
