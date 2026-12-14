@@ -71,6 +71,11 @@
   smallText.textContent = '.framer-text.framer-styles-preset-ulmlax, .framer-text.framer-styles-preset-reset, .framer-text.framer-styles-preset-1rj0g9a, .framer-text.framer-styles-preset-zzikzv, .framer-text.framer-styles-preset-aaie5k, .framer-text.framer-styles-preset-lkph27, .framer-text.framer-styles-preset-1c9aje4, .framer-text.framer-styles-preset-pux92j, .framer-text.framer-styles-preset-c9ki3c { font-size: calc(var(--framer-font-size, 16px) + 2px) !important; } .framer-form-input { font-size: calc(var(--framer-input-font-size, 16px) + 2px) !important; }';
   document.documentElement.appendChild(smallText);
 
+  // The header stays on screen while scrolling (the template slides it away on the way down).
+  const sticky = document.createElement('style');
+  sticky.textContent = '.framer-1bdoi7c-container { position: fixed !important; top: 0 !important; transform: none !important; opacity: 1 !important; }';
+  document.documentElement.appendChild(sticky);
+
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
   nav.textContent = `
