@@ -3,6 +3,8 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { applySeo, seoScript } from './seo.mjs';
+
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'site');
 export const PORT = Number(process.env.PORT) || 4173;
 
@@ -61,9 +63,14 @@ export async function handle(req, res) {
     const file = path.join(ROOT, path.normalize(name));
     if (!file.startsWith(ROOT + path.sep)) throw new Error('outside site');
     const ext = path.extname(file);
-    let body = await readFile(file);
+    let body = name === '/_mirror/seo.js' ? Buffer.alloc(0) : await readFile(file);
     // Blog data (.framercms) is left alone: its text cannot change length.
     if ((ext === '.htm' || ext === '.mjs') && !name.startsWith('/_mirror/')) body = Buffer.from(await edit(body.toString(), ext));
+    if (name === '/_mirror/seo.js') body = Buffer.from(await seoScript({}));
+    else if (ext === '.htm' && name !== '/404.htm') {
+      const route = name === '/home.htm' ? '/' : name.replace(/\.htm$/, '');
+      body = Buffer.from(await applySeo(body.toString(), route));
+    }
     res.writeHead(200, {
       'Content-Type': TYPES[ext] ?? 'application/octet-stream',
       'Content-Security-Policy': CSP,

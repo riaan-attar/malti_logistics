@@ -1,0 +1,82 @@
+{
+  "business": {
+    "name": "Malti Logistics",
+    "city": "Nashik",
+    "region": "Maharashtra",
+    "country": "IN",
+    "phone": "",
+    "email": "",
+    "street": "",
+    "postalCode": "",
+    "siteUrl": "",
+    "logo": "/_fr/images/SFOTyC7WyuhrZkNJJOwgPI5SRQ.svg",
+    "image": "/_fr/images/WPELciCivfeVh2kAAYaLcsBcnI.png"
+  },
+  "keywords": [
+    "Malti Logistics",
+    "logistics company in Nashik",
+    "transport company in Nashik",
+    "transporters in Nashik",
+    "freight services Nashik",
+    "trucking services Nashik",
+    "warehouse in Nashik",
+    "last mile delivery Nashik",
+    "container transport Nashik",
+    "logistics Maharashtra"
+  ],
+  "noindex": [
+    "/legal/",
+    "/career/",
+    "/blog/"
+  ],
+  "pages": {
+    "/": [
+      "Malti Logistics | Transport & Logistics Company in Nashik",
+      "Malti Logistics is a transport and logistics company in Nashik, Maharashtra, offering freight trucking, warehousing, express distribution and last mile delivery."
+    ],
+    "/about-us": [
+      "About Malti Logistics | Logistics Company in Nashik",
+      "Learn about Malti Logistics, a Nashik-based transport and logistics company serving businesses across Maharashtra and India."
+    ],
+    "/services": [
+      "Logistics Services in Nashik | Malti Logistics",
+      "Freight trucking, warehousing and storage, container transport, express distribution and last mile delivery from Malti Logistics, Nashik."
+    ],
+    "/services/freight-trucking": [
+      "Freight & Trucking Services in Nashik | Malti Logistics",
+      "Road freight and trucking from Nashik for palletised, industrial and commercial cargo, by Malti Logistics."
+    ],
+    "/services/warehouse-and-storage": [
+      "Warehouse & Storage in Nashik | Malti Logistics",
+      "Warehousing and storage solutions in Nashik for your goods, from Malti Logistics."
+    ],
+    "/services/container-transport": [
+      "Container Transport in Nashik | Malti Logistics",
+      "Container transport to and from Nashik across Maharashtra and India with Malti Logistics."
+    ],
+    "/services/express-distribution": [
+      "Express Distribution in Nashik | Malti Logistics",
+      "Time-sensitive express distribution from Nashik with Malti Logistics."
+    ],
+    "/services/last-mile-delivery": [
+      "Last Mile Delivery in Nashik | Malti Logistics",
+      "Last mile delivery in Nashik and surrounding areas by Malti Logistics."
+    ],
+    "/contact": [
+      "Contact Malti Logistics, Nashik | Get a Quote",
+      "Contact Malti Logistics in Nashik, Maharashtra for transport, warehousing and delivery enquiries."
+    ],
+    "/investors": [
+      "Investors | Malti Logistics, Nashik",
+      "Investor information from Malti Logistics, a transport and logistics company in Nashik."
+    ],
+    "/career": [
+      "Careers at Malti Logistics, Nashik",
+      "Careers in transport and logistics with Malti Logistics, Nashik."
+    ],
+    "/blog": [
+      "Logistics Blog | Malti Logistics, Nashik",
+      "Articles on freight, transport and supply chains from Malti Logistics, Nashik."
+    ]
+  }
+}
