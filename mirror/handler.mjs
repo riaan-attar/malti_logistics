@@ -11,7 +11,7 @@ export const PORT = Number(process.env.PORT) || 4173;
 const TYPES = {
   '.htm': 'text/html; charset=utf-8', '.mjs': 'text/javascript', '.js': 'text/javascript',
   '.json': 'application/json', '.css': 'text/css', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg',
-  '.png': 'image/png', '.woff2': 'font/woff2', '.framercms': 'application/octet-stream',
+  '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.framercms': 'application/octet-stream',
 };
 
 // Text edits from content/*.json: { "Section": { "original text": "new text" } }. Read on every request.
