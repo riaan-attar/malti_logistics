@@ -76,6 +76,11 @@
   sticky.textContent = '.framer-1bdoi7c-container { position: fixed !important; top: 0 !important; transform: none !important; opacity: 1 !important; }';
   document.documentElement.appendChild(sticky);
 
+  // The two phone numbers sit one below the other.
+  const phones = document.createElement('style');
+  phones.textContent = 'a[href="tel:+917507434455"] { white-space: pre-line !important; }';
+  document.documentElement.appendChild(phones);
+
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
   nav.textContent = `
