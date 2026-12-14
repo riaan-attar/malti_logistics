@@ -40,5 +40,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/blog/:slug",
+      "destination": "/blog",
+      "permanent": true
+    }
   ]
 }

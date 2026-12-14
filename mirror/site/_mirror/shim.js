@@ -30,4 +30,17 @@
     });
     return new Response(new Blob(parts));
   };
+
+  // Individual blog posts were removed: their cards on /blog are not clickable.
+  const post = (e) => {
+    const link = e.target.closest?.('a[href]');
+    if (!link || !new window.URL(link.href).pathname.startsWith('/blog/')) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+  };
+  window.addEventListener('click', post, true);
+  window.addEventListener('auxclick', post, true);
+  const style = document.createElement('style');
+  style.textContent = 'a[href*="blog/"] { cursor: default !important; }';
+  document.documentElement.appendChild(style);
 })();

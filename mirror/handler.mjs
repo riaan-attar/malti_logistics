@@ -57,6 +57,7 @@ const CSP = "default-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'";
 
 export async function handle(req, res) {
   try {
+    if (/^\/blog\/./.test(req.url)) return res.writeHead(301, { Location: '/blog' }).end();
     let name = decodeURIComponent(new URL(req.url, 'http://x').pathname).replace(/(?<=.)\/$/, '');
     if (name === '/') name = '/home.htm';
     else if (!path.extname(name)) name += '.htm';
