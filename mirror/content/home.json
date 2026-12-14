@@ -1,16 +1,16 @@
 {
   "Hero": {
-    "SMART LOGISTICS": "SMART LOGISTICS",
+    "IMPORT EXPORT": "IMPORT EXPORT",
     "SOLUTIONS": "SOLUTIONS",
-    "SMART LOGISTICS SOLUTIONS": "SMART LOGISTICS SOLUTIONS",
-    "LOGISTICS": "LOGISTICS",
-    "THAT MOVE WITH": "THAT MOVE WITH",
-    "PRECISION.": "PRECISION.",
-    "Malti Logistics, based in Nashik, delivers a smarter, faster and more reliable way to move goods, with modern trucking, optimised routing and real-time visibility on every shipment.": "Malti Logistics, based in Nashik, delivers a smarter, faster and more reliable way to move goods, with modern trucking, optimised routing and real-time visibility on every shipment."
+    "IMPORT EXPORT SOLUTIONS": "IMPORT EXPORT SOLUTIONS",
+    "TRADE": "TRADE",
+    "THAT MOVES WITH": "THAT MOVES WITH",
+    "CONFIDENCE.": "CONFIDENCE.",
+    "Malti Logistics, based in Nashik, imports and exports goods with careful sourcing, proper paperwork and dependable shipping to and from India.": "Malti Logistics, based in Nashik, imports and exports goods with careful sourcing, proper paperwork and dependable shipping to and from India."
   },
   "Intro": {
     "INTRODUCTION": "INTRODUCTION",
-    "Malti brings a smarter, faster and more reliable way to move goods across India, combining modern trucks, optimised routes and real-time visibility.": "Malti brings a smarter, faster and more reliable way to move goods across India, combining modern trucks, optimised routes and real-time visibility.",
+    "Malti brings a simpler, more reliable way to trade across borders, bringing together careful sourcing, clear paperwork and dependable shipping.": "Malti brings a simpler, more reliable way to trade across borders, bringing together careful sourcing, clear paperwork and dependable shipping.",
     "Malti": "Malti",
     "time": "time",
     "Enjoy a smooth, uninterrupted flow from JNPT and other ports to your customer’s doorstep, through a delivery network built for speed and transparency.": "Enjoy a smooth, uninterrupted flow from JNPT and other ports to your customer’s doorstep, through a delivery network built for speed and transparency.",
@@ -53,15 +53,15 @@
   },
   "Who We Are": {
     "SUCCESSFUL DELIVERIES": "SUCCESSFUL DELIVERIES",
-    "A proven track record of over 145,000 shipments managed through our integrated system with total transparency, security, absolute speed, and precision.": "A proven track record of over 145,000 shipments managed through our integrated system with total transparency, security, absolute speed, and precision.",
-    "VEHICLE SPEC": "VEHICLE SPEC",
-    "High-capacity trucks equipped with advanced suspension and climate control for sensitive cargo.": "High-capacity trucks equipped with advanced suspension and climate control for sensitive cargo.",
-    "ELITE OPERATORS": "ELITE OPERATORS",
-    "100% of our operators are certified professionals with over 500+ hours of specialized safety training.": "100% of our operators are certified professionals with over 500+ hours of specialized safety training.",
-    "ECO-FLEET": "ECO-FLEET",
-    "Low-emission engines and aerodynamic designs that reduce carbon footprint without sacrificing power.": "Low-emission engines and aerodynamic designs that reduce carbon footprint without sacrificing power.",
+    "We import and export agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles, with care at every step.": "We import and export agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles, with care at every step.",
+    "SOURCING": "SOURCING",
+    "We find suppliers and goods that match your specification, quantity and budget.": "We find suppliers and goods that match your specification, quantity and budget.",
+    "DOCUMENTATION": "DOCUMENTATION",
+    "Invoices, packing lists, shipping bills and customs papers are prepared carefully to avoid delays.": "Invoices, packing lists, shipping bills and customs papers are prepared carefully to avoid delays.",
+    "PACKAGING": "PACKAGING",
+    "Export packing suited to each product, from fresh farm produce to furniture.": "Export packing suited to each product, from fresh farm produce to furniture.",
     "CARGO SAFETY": "CARGO SAFETY",
-    "Every unit features industrial-grade securing systems and impact sensors for maximum freight safety.": "Every unit features industrial-grade securing systems and impact sensors for maximum freight safety."
+    "Goods are checked, secured and handled carefully all the way to the buyer.": "Goods are checked, secured and handled carefully all the way to the buyer."
   },
   "Partnership": {
     "INVESTORS AND PARTNERS": "INVESTORS AND PARTNERS",
@@ -70,21 +70,21 @@
   },
   "FAQs": {
     "Frequently Asked Questions": "Frequently Asked Questions",
-    "What types of transportation services does Malti provide?": "What types of transportation services does Malti provide?",
-    "Can I track my shipments in real time?": "Can I track my shipments in real time?",
-    "What regions does Malti operate in?": "What regions does Malti operate in?",
-    "How do you ensure cargo safety and on-time delivery?": "How do you ensure cargo safety and on-time delivery?",
-    "How can I get a quote or start working with Malti?": "How can I get a quote or start working with Malti?"
+    "What does Malti import and export?": "What does Malti import and export?",
+    "Will I get updates on my shipment?": "Will I get updates on my shipment?",
+    "Which countries do you trade with?": "Which countries do you trade with?",
+    "How do you keep my goods safe?": "How do you keep my goods safe?",
+    "How do I place an order or get a quotation?": "How do I place an order or get a quotation?"
   },
   "Not visible on load (answers, menus)": {
-    "High-capacity trucks with advanced climate control systems.": "High-capacity trucks with advanced climate control systems.",
-    "We move agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles, with road transport, container movement, warehousing and last-mile delivery.": "We move agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles, with road transport, container movement, warehousing and last-mile delivery.",
-    "Can you help with e-way bills and export documents?": "Can you help with e-way bills and export documents?",
-    "Share your consignment details and our team will guide you on the e-way bill and shipping documents it needs.": "Share your consignment details and our team will guide you on the e-way bill and shipping documents it needs.",
-    "We use real-time data to plan routes, anticipate delays and adjust trips so that deliveries stay on time.": "We use real-time data to plan routes, anticipate delays and adjust trips so that deliveries stay on time.",
-    "Yes. Our dashboard provides real-time tracking, live ETAs, shipment status updates, and delivery confirmations for full visibility.": "Yes. Our dashboard provides real-time tracking, live ETAs, shipment status updates, and delivery confirmations for full visibility.",
-    "We operate across India, with international movement to China, Dubai, South Korea and Nepal, covering ports, MIDC industrial areas, warehouses and major highway routes.": "We operate across India, with international movement to China, Dubai, South Korea and Nepal, covering ports, MIDC industrial areas, warehouses and major highway routes.",
-    "We use well-maintained vehicles, trained drivers, planned routes and strict safety checks to protect cargo and keep delivery timelines.": "We use well-maintained vehicles, trained drivers, planned routes and strict safety checks to protect cargo and keep delivery timelines.",
-    "Call us, email us or use the contact form with your shipment details, and we will send you a clear quotation.": "Call us, email us or use the contact form with your shipment details, and we will send you a clear quotation."
+    "We find suppliers and goods that match your specification and budget.": "We find suppliers and goods that match your specification and budget.",
+    "We deal in agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles. Ask us about anything else you want to trade.": "We deal in agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles. Ask us about anything else you want to trade.",
+    "Can you help with customs and export documents?": "Can you help with customs and export documents?",
+    "Yes. We help prepare the invoices, packing lists, shipping and customs documents your consignment needs.": "Yes. We help prepare the invoices, packing lists, shipping and customs documents your consignment needs.",
+    "We agree dispatch dates with you and follow up at each stage to avoid delays.": "We agree dispatch dates with you and follow up at each stage to avoid delays.",
+    "Yes. We keep you informed at the key stages, from dispatch to customs clearance and delivery.": "Yes. We keep you informed at the key stages, from dispatch to customs clearance and delivery.",
+    "We work from Nashik, India, with China, Dubai, South Korea and Nepal. Contact us about other destinations.": "We work from Nashik, India, with China, Dubai, South Korea and Nepal. Contact us about other destinations.",
+    "We check goods before dispatch, pack them to suit the product and work with experienced carriers. We also recommend insuring your consignment.": "We check goods before dispatch, pack them to suit the product and work with experienced carriers. We also recommend insuring your consignment.",
+    "Send us the product, quantity and destination by phone, WhatsApp, email or the contact form, and we will send you a quotation.": "Send us the product, quantity and destination by phone, WhatsApp, email or the contact form, and we will send you a quotation."
   }
 }
