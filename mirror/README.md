@@ -20,7 +20,7 @@ and cannot be edited here. Text split into single letters for animation may show
 for a moment.
 
 ## Deploy to Vercel
-Import the Git repository in Vercel; `vercel.json` holds the settings. To try the same build locally: `npm run build ## Change images## Change images npm run preview`.
+Import the Git repository in Vercel; `vercel.json` holds the settings. To try the same build locally: `npm run build && npm run preview`.
 
 ## Change images
 Photos in `site/_fr/images/` are WebP, each with smaller copies named `-512`, `-1024` and `-2048`. Replace a photo and its copies with your own, using the same file names and a similar shape.
