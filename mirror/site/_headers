@@ -1,0 +1,11 @@
+/*
+  Content-Security-Policy: default-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'
+
+/_fr/images/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/_fr/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/_gs/*
+  Cache-Control: public, max-age=31536000, immutable

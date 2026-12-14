@@ -70,6 +70,7 @@ export async function handle(req, res) {
       'Cache-Control': 'no-cache',
     }).end(body);
   } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain' }).end('Not found (blog posts and legal pages are not mirrored)');
+    const page = await readFile(path.join(ROOT, '404.htm'));
+    res.writeHead(404, { 'Content-Type': TYPES['.htm'], 'Content-Security-Policy': CSP }).end(page);
   }
 }
