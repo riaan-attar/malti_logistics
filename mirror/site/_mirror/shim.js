@@ -81,6 +81,17 @@
   phones.textContent = 'a[href="tel:+917507434455"] { white-space: pre-line !important; }';
   document.documentElement.appendChild(phones);
 
+  // Footer sitemap: no legal links; "Contact us" is a button under the other links.
+  const sitemapLinks = document.createElement('style');
+  sitemapLinks.textContent = `
+    footer .framer-lkk84e { display: none !important; }
+    footer nav.framer-sh5bmu { flex-direction: column !important; align-items: flex-start !important; gap: 24px !important; }
+    footer .framer-13v9di a { background: rgb(180, 219, 70) !important; border-radius: 100px !important; padding: 12px 26px !important; }
+    footer .framer-13v9di p { --framer-text-color: rgb(28, 28, 28) !important; color: rgb(28, 28, 28) !important; }
+    footer .framer-13v9di .framer-7g4gp7 { display: none !important; }
+  `;
+  document.documentElement.appendChild(sitemapLinks);
+
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
   nav.textContent = `
