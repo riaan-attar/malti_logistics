@@ -31,6 +31,11 @@
     return new Response(new Blob(parts));
   };
 
+  // The single-service pages were removed, so their "Explore" buttons are hidden.
+  const explore = document.createElement('style');
+  explore.textContent = 'a[href*="services/"] { display: none !important; }';
+  document.documentElement.appendChild(explore);
+
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
   nav.textContent = `

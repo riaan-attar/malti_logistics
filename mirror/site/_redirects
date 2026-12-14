@@ -3,3 +3,4 @@
 /blog / 301
 /blog/* / 301
 /investors / 301
+/services/* /services 301
