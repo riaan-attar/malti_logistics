@@ -99,6 +99,11 @@
   marquee.textContent = '[data-framer-name="Client Logo"] li [data-framer-name="Logo"] > div { width: 90% !important; }';
   document.documentElement.appendChild(marquee);
 
+  // Header logo: the wide Malti Import & Export lockup needs a bigger box than the template's 143x30.
+  const logo = document.createElement('style');
+  logo.textContent = 'header a[data-framer-name="Logo"] { width: 247px !important; height: 44px !important; } header a[data-framer-name="Logo"] img { object-fit: contain !important; object-position: left center !important; } @media (max-width: 1199.98px) { header a[data-framer-name="Logo"] { width: 191px !important; height: 34px !important; } }';
+  document.documentElement.appendChild(logo);
+
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
   nav.textContent = `
