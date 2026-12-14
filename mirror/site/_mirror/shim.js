@@ -66,9 +66,9 @@
   truck.textContent = 'section.framer-1tax41 .framer-dk4uwm { top: -15% !important; height: 145% !important; } section.framer-1tax41 .framer-ev1vqs { -webkit-mask-image: linear-gradient(transparent 8%, rgba(0,0,0,.2) 35%, #000 90%) !important; mask-image: linear-gradient(transparent 8%, rgba(0,0,0,.2) 35%, #000 90%) !important; }';
   document.documentElement.appendChild(truck);
 
-  // All small text (body copy, labels, links, form fields) is 2px larger than the template's.
+  // All text is larger than the template's: small text by 4px, headings by 10% (not on phones, where long words would not fit).
   const smallText = document.createElement('style');
-  smallText.textContent = '.framer-text.framer-styles-preset-ulmlax, .framer-text.framer-styles-preset-reset, .framer-text.framer-styles-preset-1rj0g9a, .framer-text.framer-styles-preset-zzikzv, .framer-text.framer-styles-preset-aaie5k, .framer-text.framer-styles-preset-lkph27, .framer-text.framer-styles-preset-1c9aje4, .framer-text.framer-styles-preset-pux92j, .framer-text.framer-styles-preset-c9ki3c { font-size: calc(var(--framer-font-size, 16px) + 2px) !important; } .framer-form-input { font-size: calc(var(--framer-input-font-size, 16px) + 2px) !important; }';
+  smallText.textContent = '.framer-text.framer-styles-preset-ulmlax, .framer-text.framer-styles-preset-reset, .framer-text.framer-styles-preset-1rj0g9a, .framer-text.framer-styles-preset-zzikzv, .framer-text.framer-styles-preset-aaie5k, .framer-text.framer-styles-preset-lkph27, .framer-text.framer-styles-preset-1c9aje4, .framer-text.framer-styles-preset-pux92j, .framer-text.framer-styles-preset-c9ki3c { font-size: calc(var(--framer-font-size, 16px) + 4px) !important; } .framer-form-input { font-size: calc(var(--framer-input-font-size, 16px) + 4px) !important; } @media (min-width: 810px) { .framer-text.framer-styles-preset-qyefr5, .framer-text.framer-styles-preset-16s4s6x, .framer-text.framer-styles-preset-33n0k0, .framer-text.framer-styles-preset-sm7c9m, .framer-text.framer-styles-preset-wwq15x, .framer-text.framer-styles-preset-1t37jgz, .framer-text.framer-styles-preset-ntvdc8 { font-size: calc(var(--framer-font-size, 32px) * 1.1) !important; } }';
   document.documentElement.appendChild(smallText);
 
   // The header stays on screen while scrolling (the template slides it away on the way down).
@@ -85,12 +85,19 @@
   const sitemapLinks = document.createElement('style');
   sitemapLinks.textContent = `
     footer .framer-lkk84e { display: none !important; }
+    footer .framer-1o7h33z, footer .framer-13v9di { flex: none !important; width: 100% !important; height: auto !important; }
+    footer .framer-13v9di a { width: max-content !important; }
     footer nav.framer-sh5bmu { flex-direction: column !important; align-items: flex-start !important; gap: 24px !important; }
     footer .framer-13v9di a { background: rgb(180, 219, 70) !important; border-radius: 100px !important; padding: 12px 26px !important; }
     footer .framer-13v9di p { --framer-text-color: rgb(28, 28, 28) !important; color: rgb(28, 28, 28) !important; }
     footer .framer-13v9di .framer-7g4gp7 { display: none !important; }
   `;
   document.documentElement.appendChild(sitemapLinks);
+
+  // Bigger flags and country names in the partner marquees (they filled only half of each cell).
+  const marquee = document.createElement('style');
+  marquee.textContent = '[data-framer-name="Client Logo"] li [data-framer-name="Logo"] > div { width: 90% !important; }';
+  document.documentElement.appendChild(marquee);
 
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
