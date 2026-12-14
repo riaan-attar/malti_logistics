@@ -36,6 +36,36 @@
   explore.textContent = 'a[href*="services/"] { display: none !important; }';
   document.documentElement.appendChild(explore);
 
+  // Breathing room above the closing "Ready to accelerate" block in the footer.
+  const cta = document.createElement('style');
+  cta.textContent = 'footer .framer-f96tck { padding-top: 140px !important; } @media (max-width: 809.98px) { footer .framer-f96tck { padding-top: 80px !important; } }';
+  document.documentElement.appendChild(cta);
+
+  // Less space above the giant footer word. The row above it is empty since the credit line was removed.
+  const word = document.createElement('style');
+  word.textContent = 'footer .framer-9ul640 { padding-top: 0 !important; } footer .framer-cvxz2e { display: none !important; }';
+  document.documentElement.appendChild(word);
+
+  // Space below "Supported by Strong Backers" on the About page.
+  const backers = document.createElement('style');
+  backers.textContent = 'section.framer-1bpes12 { padding-bottom: 140px !important; } @media (max-width: 809.98px) { section.framer-1bpes12 { padding-bottom: 80px !important; } }';
+  document.documentElement.appendChild(backers);
+
+  // Less space above "Investors and partners" (originally 300 / 120 / 100px).
+  const partners = document.createElement('style');
+  partners.textContent = 'section.framer-1tax41 .framer-12e4gwi { padding-top: 120px !important; padding-bottom: 200px !important; } @media (max-width: 1199.98px) { section.framer-1tax41 .framer-12e4gwi { padding-top: 80px !important; padding-bottom: 160px !important; } } @media (max-width: 809.98px) { section.framer-1tax41 .framer-12e4gwi { padding-top: 60px !important; padding-bottom: 220px !important; } }';
+  document.documentElement.appendChild(partners);
+
+  // Less space between the closing call to action and the sitemap (originally 150 / 100 / 60px).
+  const sitemap = document.createElement('style');
+  sitemap.textContent = 'footer .framer-f96tck { gap: 60px !important; } @media (max-width: 809.98px) { footer .framer-f96tck { gap: 40px !important; } }';
+  document.documentElement.appendChild(sitemap);
+
+  // Truck photo behind "Investors and partners": sits higher, and its fade starts earlier.
+  const truck = document.createElement('style');
+  truck.textContent = 'section.framer-1tax41 .framer-dk4uwm { top: -15% !important; height: 145% !important; } section.framer-1tax41 .framer-ev1vqs { -webkit-mask-image: linear-gradient(transparent 8%, rgba(0,0,0,.2) 35%, #000 90%) !important; mask-image: linear-gradient(transparent 8%, rgba(0,0,0,.2) 35%, #000 90%) !important; }';
+  document.documentElement.appendChild(truck);
+
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
   nav.textContent = `
