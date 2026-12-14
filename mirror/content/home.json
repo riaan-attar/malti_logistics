@@ -4,22 +4,22 @@
     "SOLUTIONS": "SOLUTIONS",
     "IMPORT EXPORT SOLUTIONS": "IMPORT EXPORT SOLUTIONS",
     "TRADE": "TRADE",
-    "THAT MOVES WITH": "THAT MOVES WITH",
+    "THAT TRADES WITH": "THAT TRADES WITH",
     "CONFIDENCE.": "CONFIDENCE.",
-    "Malti Logistics, based in Nashik, imports and exports goods with careful sourcing, proper paperwork and dependable shipping to and from India.": "Malti Logistics, based in Nashik, imports and exports goods with careful sourcing, proper paperwork and dependable shipping to and from India."
+    "Malti Import & Export, based in Nashik, imports and exports goods with careful sourcing, proper paperwork and dependable shipping to and from India.": "Malti Import & Export, based in Nashik, imports and exports goods with careful sourcing, proper paperwork and dependable shipping to and from India."
   },
   "Intro": {
     "INTRODUCTION": "INTRODUCTION",
     "Malti brings a simpler, more reliable way to trade across borders, bringing together careful sourcing, clear paperwork and dependable shipping.": "Malti brings a simpler, more reliable way to trade across borders, bringing together careful sourcing, clear paperwork and dependable shipping.",
     "Malti": "Malti",
     "time": "time",
-    "From JNPT and other ports to your buyer’s doorstep, we keep goods and paperwork moving together.": "From JNPT and other ports to your buyer’s doorstep, we keep goods and paperwork moving together.",
+    "We source, document and ship your goods, so you can buy from overseas and sell abroad with confidence.": "We source, document and ship your goods, so you can buy from overseas and sell abroad with confidence.",
     "5": "5",
     "Product categories we import and export, from farm produce to furniture.": "Product categories we import and export, from farm produce to furniture.",
     "4": "4",
     "Clear steps from enquiry to delivery, with updates along the way.": "Clear steps from enquiry to delivery, with updates along the way.",
     "3": "3",
-    "Ways to ship your cargo: by road, sea and air.": "Ways to ship your cargo: by road, sea and air.",
+    "Ways to ship your goods: by sea, air and road.": "Ways to ship your goods: by sea, air and road.",
     "Learn more about us": "Learn more about us"
   },
   "Service": {
@@ -27,16 +27,16 @@
   },
   "Solution": {
     "WHY CHOOSE US": "WHY CHOOSE US",
-    "Dependable transport built around your goods, your deadlines and your budget, from Nashik to wherever your business goes.": "Dependable transport built around your goods, your deadlines and your budget, from Nashik to wherever your business goes.",
+    "Trade support built around your products, deadlines and budget, from Nashik to markets abroad.": "Trade support built around your products, deadlines and budget, from Nashik to markets abroad.",
     "One Partner, Start to Finish": "One Partner, Start to Finish",
-    "One team looks after your consignment from pickup to delivery, so you deal with fewer people and fewer handovers.": "One team looks after your consignment from pickup to delivery, so you deal with fewer people and fewer handovers.",
+    "One team looks after your order from enquiry to customs clearance, so you deal with fewer people.": "One team looks after your order from enquiry to customs clearance, so you deal with fewer people.",
     "Clear Communication": "Clear Communication",
-    "We keep you informed at every key stage, so you always know where your shipment stands.": "We keep you informed at every key stage, so you always know where your shipment stands.",
-    "Care for Every Cargo": "Care for Every Cargo",
+    "We keep you informed at every key stage, so you always know where your order stands.": "We keep you informed at every key stage, so you always know where your order stands.",
+    "Care for Every Order": "Care for Every Order",
     "Farm produce, medicines, cosmetics or furniture: each load is packed and handled the way it needs.": "Farm produce, medicines, cosmetics or furniture: each load is packed and handled the way it needs.",
     "Reach Beyond Nashik": "Reach Beyond Nashik",
-    "We move goods to cities across India, with international shipments to China, Dubai, South Korea and Nepal.": "We move goods to cities across India, with international shipments to China, Dubai, South Korea and Nepal.",
-    "Malti connects Indian producers with buyers abroad, handling import and export from paperwork and packing to shipping and final delivery, with care at every step.": "Malti connects Indian producers with buyers abroad, handling import and export from paperwork and packing to shipping and final delivery, with care at every step."
+    "We import into India and export to China, Dubai, South Korea and Nepal.": "We import into India and export to China, Dubai, South Korea and Nepal.",
+    "Malti connects Indian producers with buyers abroad and helps Indian businesses import, handling sourcing, paperwork, packing and customs.": "Malti connects Indian producers with buyers abroad and helps Indian businesses import, handling sourcing, paperwork, packing and customs."
   },
   "How we work": {
     "How We Work": "How We Work",
@@ -47,7 +47,7 @@
     "Sourcing & Documentation": "Sourcing & Documentation",
     "We arrange the goods and prepare the paperwork, from invoices and packing lists to shipping and customs documents.": "We arrange the goods and prepare the paperwork, from invoices and packing lists to shipping and customs documents.",
     "Packing & Shipping": "Packing & Shipping",
-    "Your cargo is checked, packed to suit the product and shipped by road, sea or air, with updates along the way.": "Your cargo is checked, packed to suit the product and shipped by road, sea or air, with updates along the way.",
+    "Your goods are checked, packed to suit the product and shipped by sea, air or road, with updates along the way.": "Your goods are checked, packed to suit the product and shipped by sea, air or road, with updates along the way.",
     "Clearance & Delivery": "Clearance & Delivery",
     "We coordinate customs clearance and final delivery, so your goods reach the buyer as agreed.": "We coordinate customs clearance and final delivery, so your goods reach the buyer as agreed."
   },
@@ -60,8 +60,8 @@
     "Invoices, packing lists, shipping bills and customs papers are prepared carefully to avoid delays.": "Invoices, packing lists, shipping bills and customs papers are prepared carefully to avoid delays.",
     "PACKAGING": "PACKAGING",
     "Export packing suited to each product, from fresh farm produce to furniture.": "Export packing suited to each product, from fresh farm produce to furniture.",
-    "CARGO SAFETY": "CARGO SAFETY",
-    "Goods are checked, secured and handled carefully all the way to the buyer.": "Goods are checked, secured and handled carefully all the way to the buyer."
+    "PRODUCT QUALITY": "PRODUCT QUALITY",
+    "Goods are checked against your order and packed to export standards.": "Goods are checked against your order and packed to export standards."
   },
   "Partnership": {
     "OUR PARTNERS": "OUR PARTNERS",
@@ -71,13 +71,13 @@
   "FAQs": {
     "Frequently Asked Questions": "Frequently Asked Questions",
     "What does Malti import and export?": "What does Malti import and export?",
-    "Will I get updates on my shipment?": "Will I get updates on my shipment?",
+    "Will I get updates on my order?": "Will I get updates on my order?",
     "Which countries do you trade with?": "Which countries do you trade with?",
     "How do you keep my goods safe?": "How do you keep my goods safe?",
     "How do I place an order or get a quotation?": "How do I place an order or get a quotation?"
   },
   "Not visible on load (answers, menus)": {
-    "We find suppliers and goods that match your specification and budget.": "We find suppliers and goods that match your specification and budget.",
+    "We find suppliers and goods that match your specification, quantity and budget.": "We find suppliers and goods that match your specification, quantity and budget.",
     "We deal in agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles. Ask us about anything else you want to trade.": "We deal in agro products, cosmetics, pharmaceuticals, kids’ products, furniture and articles. Ask us about anything else you want to trade.",
     "Can you help with customs and export documents?": "Can you help with customs and export documents?",
     "Yes. We help prepare the invoices, packing lists, shipping and customs documents your consignment needs.": "Yes. We help prepare the invoices, packing lists, shipping and customs documents your consignment needs.",
