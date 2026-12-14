@@ -66,6 +66,11 @@
   truck.textContent = 'section.framer-1tax41 .framer-dk4uwm { top: -15% !important; height: 145% !important; } section.framer-1tax41 .framer-ev1vqs { -webkit-mask-image: linear-gradient(transparent 8%, rgba(0,0,0,.2) 35%, #000 90%) !important; mask-image: linear-gradient(transparent 8%, rgba(0,0,0,.2) 35%, #000 90%) !important; }';
   document.documentElement.appendChild(truck);
 
+  // All small text (body copy, labels, links, form fields) is 2px larger than the template's.
+  const smallText = document.createElement('style');
+  smallText.textContent = '.framer-text.framer-styles-preset-ulmlax, .framer-text.framer-styles-preset-reset, .framer-text.framer-styles-preset-1rj0g9a, .framer-text.framer-styles-preset-zzikzv, .framer-text.framer-styles-preset-aaie5k, .framer-text.framer-styles-preset-lkph27, .framer-text.framer-styles-preset-1c9aje4, .framer-text.framer-styles-preset-pux92j, .framer-text.framer-styles-preset-c9ki3c { font-size: calc(var(--framer-font-size, 16px) + 2px) !important; } .framer-form-input { font-size: calc(var(--framer-input-font-size, 16px) + 2px) !important; }';
+  document.documentElement.appendChild(smallText);
+
   // Menu items sit in the middle of the header bar, not beside the logo.
   const nav = document.createElement('style');
   nav.textContent = `
